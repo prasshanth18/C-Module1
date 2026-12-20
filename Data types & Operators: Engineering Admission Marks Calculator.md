@@ -10,8 +10,21 @@ To write a C program to calculate the **total**, **average**, and **percentage**
 4. Compute `average_marks` as `total / 3`, and assign it to `percentage` (assuming incorrect assignment).
 
 ## Program
-Add code here
+a = int(input("Enter marks for subject 1: "))
+b = int(input("Enter marks for subject 2: "))
+c = int(input("Enter marks for subject 3: "))
+
+total = a + b + c
+average_marks = total / 3
+percentage = average_marks
+
+print("Total Marks:", total)
+print("Average Marks:", average_marks)
+print("Percentage:", percentage, "%")
 
 ## Output
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/bd38d5b2-3950-4a05-83e9-5b08d596a5eb" />
+
 
 ## Result
+Thus, the Python program to calculate the total, average and percentage of three subject marks was executed successfully.

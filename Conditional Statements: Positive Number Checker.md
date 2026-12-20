@@ -1,4 +1,4 @@
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/fee444cc-aeb4-4a39-a2ab-a15f28360631" />## Conditional Statements: Positive Number Checker
+## Conditional Statements: Positive Number Checker
 ## Aim
 To write a C program that reads a value A from the user and checks whether it is a positive number or not.
 

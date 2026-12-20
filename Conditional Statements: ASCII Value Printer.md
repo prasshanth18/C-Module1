@@ -13,8 +13,16 @@ To write a C program that prints the ASCII value of the characters 'a', 'z', 'A'
 4. If ch matches any of these cases, print its ASCII value using the printf function with %d format specifier.
 
 ## Program
-Add code here
+ch = input("Enter a character: ")
 
-## Output
+if ch == 'a' or ch == 'A' or ch == 'z' or ch == 'Z':
+    print("ASCII value is:", ord(ch))
+else:
+    print("Enter a valid alphabet")
+
+## Output  
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/eeafca02-f07e-4f5b-a847-12aa4119f242" />
+
 
 ## Result
+Thus the above program has been executed successfully

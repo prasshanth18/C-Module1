@@ -11,10 +11,18 @@ To write a C program to find the **quotient** of two integer numbers.
 5. Return 0 to indicate successful execution.
 
 ## Program
-Add code here
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+quotient = a // b
+
+print("First number:", a)
+print("Second number:", b)
+print("Quotient:", quotient)
 
 ## Output
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b4a7bf0f-b1e2-4fea-b608-7aa21e5d1814" />
 
 ## Result
-
+Thus, the Python program to find the quotient of two integer numbers was executed successfully.
     
